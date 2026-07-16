@@ -1,0 +1,52 @@
+{
+  "schema_version": 4,
+  "project_id": "074133a6825c4f438d27a99eef2bd2c9",
+  "title": "Room 3",
+  "design_type": "interior",
+  "source_type": "ai",
+  "generation_mode": "regenerate",
+  "cost_pkr": 500000.0,
+  "creation_date": "2026-06-29T23:35:35",
+  "last_modified": "2026-06-29T23:35:35",
+  "status": "ready",
+  "thumbnail_path": "variants/variant_1.png",
+  "base_360_path": "base_360.png",
+  "active_variant_id": "variant_1",
+  "variant_ids": [
+    "variant_1"
+  ],
+  "composite_360_path": "variants/variant_1.png",
+  "variants": {
+    "variant_1": {
+      "variant_id": "variant_1",
+      "image_path": "variants/variant_1.png",
+      "prompt": "Modern interior design, open-concept living space, minimalist aesthetic with a warm organic touch. Features include floor-to-ceiling windows with soft natural daylight, a neutral color palette of warm beige, charcoal, and light oak wood. High-end materials such as matte stone surfaces, brushed brass hardware, and textured linen upholstery. Clean architectural lines, subtle ambient cove lighting, and a curated selection of sculptural furniture. Photorealistic, 8k resolution, architectural photography style, serene and sophisticated atmosphere. Target budget: PKR 500,000. This is a higher-budget project. Keep the design aligned to the stated budget and avoid exaggerated luxury cues that exceed the cost. Prioritize room scale, furniture practicality, and durable finishes. Design type: interior. Create a realistic seamless equirectangular 360 panorama in 2:1 aspect ratio, full room/environment coverage, natural perspective, no text, no labels, no watermark, and no black seam or center split.\nVariant 1: create a clearly different but realistic option with unique materials, lighting, and layout mood. Keep it as a seamless panoramic image.",
+      "image_provider": "huggingface",
+      "created_at": "2026-06-29T23:35:35",
+      "width": 2048,
+      "height": 1024
+    }
+  },
+  "frames": {},
+  "versions": {},
+  "panorama_layers": {
+    "structure_base": {
+      "layer_id": "structure_base",
+      "layer_type": "structure",
+      "name": "Base structure",
+      "source_type": "base",
+      "asset_path": "base_360.png",
+      "mask_path": "",
+      "created_at": "2026-06-29T23:35:35",
+      "z_order": 0,
+      "visible": true,
+      "locked": true,
+      "prompt": null,
+      "asset_reference": null,
+      "frame_id": null,
+      "source_view": null,
+      "panorama_bbox": null,
+      "legacy": false
+    }
+  }
+}

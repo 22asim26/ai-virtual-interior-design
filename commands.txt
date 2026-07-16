@@ -1,0 +1,2 @@
+cd D:\projects\ai_designer\desktop
+npm run preview -- --host 127.0.0.1 --port 8080

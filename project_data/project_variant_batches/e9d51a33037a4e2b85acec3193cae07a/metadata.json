@@ -1,0 +1,78 @@
+{
+  "batch_id": "e9d51a33037a4e2b85acec3193cae07a",
+  "title": "1",
+  "design_type": "interior",
+  "source_type": "ai",
+  "generation_mode": "regenerate",
+  "cost_pkr": 250000.0,
+  "variant_count": 6,
+  "prompt": "Modern living room with wooden textures, warm indirect light, panoramic 360 composition.",
+  "analysis": null,
+  "source_canvas": null,
+  "use_local_assets": false,
+  "local_asset_pack": null,
+  "local_asset_room_family": null,
+  "local_asset_context": null,
+  "created_at": "2026-07-07T13:49:53",
+  "status": "completed",
+  "completed_count": 6,
+  "successful_count": 6,
+  "failed_count": 0,
+  "error": null,
+  "variants": [
+    {
+      "variant_id": "variant_1",
+      "image_path": "variant_1.png",
+      "image_url": "/project-variants/e9d51a33037a4e2b85acec3193cae07a/assets/variant_1.png",
+      "prompt": "Modern living room with wooden textures, warm indirect light, panoramic 360 composition. Target budget: PKR 250,000. This is a higher-budget project. Keep the design aligned to the stated budget and avoid exaggerated luxury cues that exceed the cost. Prioritize room scale, furniture practicality, and durable finishes. Design type: interior. Create a realistic seamless equirectangular 360 panorama in 2:1 aspect ratio, full room/environment coverage, natural perspective, no text, no labels, no watermark, and no black seam or center split.\nVariant 1: create a clearly different but realistic option with unique materials, lighting, and layout mood. Keep it as a seamless panoramic image.",
+      "image_provider": "huggingface",
+      "status": "ready",
+      "error": null
+    },
+    {
+      "variant_id": "variant_2",
+      "image_path": "variant_2.png",
+      "image_url": "/project-variants/e9d51a33037a4e2b85acec3193cae07a/assets/variant_2.png",
+      "prompt": "Modern living room with wooden textures, warm indirect light, panoramic 360 composition. Target budget: PKR 250,000. This is a higher-budget project. Keep the design aligned to the stated budget and avoid exaggerated luxury cues that exceed the cost. Prioritize room scale, furniture practicality, and durable finishes. Design type: interior. Create a realistic seamless equirectangular 360 panorama in 2:1 aspect ratio, full room/environment coverage, natural perspective, no text, no labels, no watermark, and no black seam or center split.\nVariant 2: create a clearly different but realistic option with unique materials, lighting, and layout mood. Keep it as a seamless panoramic image.",
+      "image_provider": "huggingface",
+      "status": "ready",
+      "error": null
+    },
+    {
+      "variant_id": "variant_3",
+      "image_path": "variant_3.png",
+      "image_url": "/project-variants/e9d51a33037a4e2b85acec3193cae07a/assets/variant_3.png",
+      "prompt": "Modern living room with wooden textures, warm indirect light, panoramic 360 composition. Target budget: PKR 250,000. This is a higher-budget project. Keep the design aligned to the stated budget and avoid exaggerated luxury cues that exceed the cost. Prioritize room scale, furniture practicality, and durable finishes. Design type: interior. Create a realistic seamless equirectangular 360 panorama in 2:1 aspect ratio, full room/environment coverage, natural perspective, no text, no labels, no watermark, and no black seam or center split.\nVariant 3: create a clearly different but realistic option with unique materials, lighting, and layout mood. Keep it as a seamless panoramic image.",
+      "image_provider": "huggingface",
+      "status": "ready",
+      "error": null
+    },
+    {
+      "variant_id": "variant_4",
+      "image_path": "variant_4.png",
+      "image_url": "/project-variants/e9d51a33037a4e2b85acec3193cae07a/assets/variant_4.png",
+      "prompt": "Modern living room with wooden textures, warm indirect light, panoramic 360 composition. Target budget: PKR 250,000. This is a higher-budget project. Keep the design aligned to the stated budget and avoid exaggerated luxury cues that exceed the cost. Prioritize room scale, furniture practicality, and durable finishes. Design type: interior. Create a realistic seamless equirectangular 360 panorama in 2:1 aspect ratio, full room/environment coverage, natural perspective, no text, no labels, no watermark, and no black seam or center split.\nVariant 4: create a clearly different but realistic option with unique materials, lighting, and layout mood. Keep it as a seamless panoramic image.",
+      "image_provider": "huggingface",
+      "status": "ready",
+      "error": null
+    },
+    {
+      "variant_id": "variant_5",
+      "image_path": "variant_5.png",
+      "image_url": "/project-variants/e9d51a33037a4e2b85acec3193cae07a/assets/variant_5.png",
+      "prompt": "Modern living room with wooden textures, warm indirect light, panoramic 360 composition. Target budget: PKR 250,000. This is a higher-budget project. Keep the design aligned to the stated budget and avoid exaggerated luxury cues that exceed the cost. Prioritize room scale, furniture practicality, and durable finishes. Design type: interior. Create a realistic seamless equirectangular 360 panorama in 2:1 aspect ratio, full room/environment coverage, natural perspective, no text, no labels, no watermark, and no black seam or center split.\nVariant 5: create a clearly different but realistic option with unique materials, lighting, and layout mood. Keep it as a seamless panoramic image.",
+      "image_provider": "huggingface",
+      "status": "ready",
+      "error": null
+    },
+    {
+      "variant_id": "variant_6",
+      "image_path": "variant_6.png",
+      "image_url": "/project-variants/e9d51a33037a4e2b85acec3193cae07a/assets/variant_6.png",
+      "prompt": "Modern living room with wooden textures, warm indirect light, panoramic 360 composition. Target budget: PKR 250,000. This is a higher-budget project. Keep the design aligned to the stated budget and avoid exaggerated luxury cues that exceed the cost. Prioritize room scale, furniture practicality, and durable finishes. Design type: interior. Create a realistic seamless equirectangular 360 panorama in 2:1 aspect ratio, full room/environment coverage, natural perspective, no text, no labels, no watermark, and no black seam or center split.\nVariant 6: create a clearly different but realistic option with unique materials, lighting, and layout mood. Keep it as a seamless panoramic image.",
+      "image_provider": "huggingface",
+      "status": "ready",
+      "error": null
+    }
+  ]
+}

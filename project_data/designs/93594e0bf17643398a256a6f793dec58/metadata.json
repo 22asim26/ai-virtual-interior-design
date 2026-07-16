@@ -1,0 +1,72 @@
+{
+  "schema_version": 4,
+  "project_id": "93594e0bf17643398a256a6f793dec58",
+  "title": "title 20",
+  "design_type": "interior",
+  "source_type": "ai",
+  "generation_mode": "regenerate",
+  "cost_pkr": 500000.0,
+  "creation_date": "2026-07-15T11:50:43",
+  "last_modified": "2026-07-15T11:50:43",
+  "status": "ready",
+  "thumbnail_path": "variants/variant_3.png",
+  "base_360_path": "base_360.png",
+  "active_variant_id": "variant_3",
+  "variant_ids": [
+    "variant_1",
+    "variant_2",
+    "variant_3"
+  ],
+  "composite_360_path": "variants/variant_3.png",
+  "variants": {
+    "variant_1": {
+      "variant_id": "variant_1",
+      "image_path": "variants/variant_1.png",
+      "prompt": "A photorealistic interior design of a modern living room, 500,000 PKR budget-friendly renovation, clean contemporary aesthetic, focus on high-quality paint finish, elegant custom MDF wall paneling, warm LED strip cove lighting, light oak wood flooring, neutral color palette with soft beige and charcoal grey accents, space-efficient modular furniture, minimalist decor, natural sunlight streaming through sheer curtains, 8k resolution, architectural photography style, balanced composition. Target budget: PKR 500,000. This is a higher-budget project. Keep the design aligned to the stated budget and avoid exaggerated luxury cues that exceed the cost. Prioritize room scale, furniture practicality, and durable finishes. Design type: interior. Create a realistic seamless equirectangular 360 panorama in 2:1 aspect ratio, full room/environment coverage, natural perspective, no text, no labels, no watermark, and no black seam or center split.\nVariant 1: create a clearly different but realistic option with unique materials, lighting, and layout mood. Keep it as a seamless panoramic image.",
+      "image_provider": "huggingface",
+      "created_at": "2026-07-15T11:50:43",
+      "width": 2048,
+      "height": 1024
+    },
+    "variant_2": {
+      "variant_id": "variant_2",
+      "image_path": "variants/variant_2.png",
+      "prompt": "A photorealistic interior design of a modern living room, 500,000 PKR budget-friendly renovation, clean contemporary aesthetic, focus on high-quality paint finish, elegant custom MDF wall paneling, warm LED strip cove lighting, light oak wood flooring, neutral color palette with soft beige and charcoal grey accents, space-efficient modular furniture, minimalist decor, natural sunlight streaming through sheer curtains, 8k resolution, architectural photography style, balanced composition. Target budget: PKR 500,000. This is a higher-budget project. Keep the design aligned to the stated budget and avoid exaggerated luxury cues that exceed the cost. Prioritize room scale, furniture practicality, and durable finishes. Design type: interior. Create a realistic seamless equirectangular 360 panorama in 2:1 aspect ratio, full room/environment coverage, natural perspective, no text, no labels, no watermark, and no black seam or center split.\nVariant 2: create a clearly different but realistic option with unique materials, lighting, and layout mood. Keep it as a seamless panoramic image.",
+      "image_provider": "huggingface",
+      "created_at": "2026-07-15T11:50:43",
+      "width": 2048,
+      "height": 1024
+    },
+    "variant_3": {
+      "variant_id": "variant_3",
+      "image_path": "variants/variant_3.png",
+      "prompt": "A photorealistic interior design of a modern living room, 500,000 PKR budget-friendly renovation, clean contemporary aesthetic, focus on high-quality paint finish, elegant custom MDF wall paneling, warm LED strip cove lighting, light oak wood flooring, neutral color palette with soft beige and charcoal grey accents, space-efficient modular furniture, minimalist decor, natural sunlight streaming through sheer curtains, 8k resolution, architectural photography style, balanced composition. Target budget: PKR 500,000. This is a higher-budget project. Keep the design aligned to the stated budget and avoid exaggerated luxury cues that exceed the cost. Prioritize room scale, furniture practicality, and durable finishes. Design type: interior. Create a realistic seamless equirectangular 360 panorama in 2:1 aspect ratio, full room/environment coverage, natural perspective, no text, no labels, no watermark, and no black seam or center split.\nVariant 3: create a clearly different but realistic option with unique materials, lighting, and layout mood. Keep it as a seamless panoramic image.",
+      "image_provider": "huggingface",
+      "created_at": "2026-07-15T11:50:43",
+      "width": 2048,
+      "height": 1024
+    }
+  },
+  "frames": {},
+  "versions": {},
+  "panorama_layers": {
+    "structure_base": {
+      "layer_id": "structure_base",
+      "layer_type": "structure",
+      "name": "Base structure",
+      "source_type": "base",
+      "asset_path": "base_360.png",
+      "mask_path": "",
+      "created_at": "2026-07-15T11:50:43",
+      "z_order": 0,
+      "visible": true,
+      "locked": true,
+      "prompt": null,
+      "asset_reference": null,
+      "frame_id": null,
+      "source_view": null,
+      "panorama_bbox": null,
+      "legacy": false
+    }
+  }
+}

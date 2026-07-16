@@ -1,0 +1,52 @@
+{
+  "schema_version": 4,
+  "project_id": "efb4b547d9ba49eba44972043fecfc16",
+  "title": "title 20",
+  "design_type": "interior",
+  "source_type": "user",
+  "generation_mode": "redesign",
+  "cost_pkr": 500000.0,
+  "creation_date": "2026-07-15T11:52:02",
+  "last_modified": "2026-07-15T11:52:02",
+  "status": "ready",
+  "thumbnail_path": "variants/variant_1.png",
+  "base_360_path": "base_360.png",
+  "active_variant_id": "variant_1",
+  "variant_ids": [
+    "variant_1"
+  ],
+  "composite_360_path": "variants/variant_1.png",
+  "variants": {
+    "variant_1": {
+      "variant_id": "variant_1",
+      "image_path": "variants/variant_1.png",
+      "prompt": "",
+      "image_provider": "fixed-redesign-dataset",
+      "created_at": "2026-07-15T11:52:02",
+      "width": 1440,
+      "height": 720
+    }
+  },
+  "frames": {},
+  "versions": {},
+  "panorama_layers": {
+    "structure_base": {
+      "layer_id": "structure_base",
+      "layer_type": "structure",
+      "name": "Base structure",
+      "source_type": "base",
+      "asset_path": "base_360.png",
+      "mask_path": "",
+      "created_at": "2026-07-15T11:52:02",
+      "z_order": 0,
+      "visible": true,
+      "locked": true,
+      "prompt": null,
+      "asset_reference": null,
+      "frame_id": null,
+      "source_view": null,
+      "panorama_bbox": null,
+      "legacy": false
+    }
+  }
+}

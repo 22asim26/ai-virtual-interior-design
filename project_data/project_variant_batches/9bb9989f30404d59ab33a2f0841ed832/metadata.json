@@ -1,0 +1,61 @@
+{
+  "batch_id": "9bb9989f30404d59ab33a2f0841ed832",
+  "title": "Interior Project",
+  "design_type": "interior",
+  "source_type": "user",
+  "generation_mode": "redesign",
+  "cost_pkr": 25000.0,
+  "variant_count": 4,
+  "prompt": "",
+  "analysis": "Analyzing reference image and preparing redesign variants.",
+  "source_canvas": "redesign_source.png",
+  "use_local_assets": false,
+  "local_asset_pack": null,
+  "local_asset_room_family": null,
+  "local_asset_context": null,
+  "matched_redesign_sample": "5",
+  "created_at": "2026-07-07T14:32:13",
+  "status": "completed",
+  "completed_count": 4,
+  "successful_count": 4,
+  "failed_count": 0,
+  "error": null,
+  "variants": [
+    {
+      "variant_id": "variant_1",
+      "image_path": "variant_1.png",
+      "image_url": "/project-variants/9bb9989f30404d59ab33a2f0841ed832/assets/variant_1.png",
+      "prompt": "",
+      "image_provider": "fixed-redesign-dataset",
+      "status": "ready",
+      "error": null
+    },
+    {
+      "variant_id": "variant_2",
+      "image_path": "variant_2.png",
+      "image_url": "/project-variants/9bb9989f30404d59ab33a2f0841ed832/assets/variant_2.png",
+      "prompt": "",
+      "image_provider": "fixed-redesign-dataset",
+      "status": "ready",
+      "error": null
+    },
+    {
+      "variant_id": "variant_3",
+      "image_path": "variant_3.png",
+      "image_url": "/project-variants/9bb9989f30404d59ab33a2f0841ed832/assets/variant_3.png",
+      "prompt": "",
+      "image_provider": "fixed-redesign-dataset",
+      "status": "ready",
+      "error": null
+    },
+    {
+      "variant_id": "variant_4",
+      "image_path": "variant_4.png",
+      "image_url": "/project-variants/9bb9989f30404d59ab33a2f0841ed832/assets/variant_4.png",
+      "prompt": "",
+      "image_provider": "fixed-redesign-dataset",
+      "status": "ready",
+      "error": null
+    }
+  ]
+}

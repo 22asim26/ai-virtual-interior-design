@@ -1,0 +1,62 @@
+{
+  "schema_version": 4,
+  "project_id": "52977258ed9f42d990225998da20d75c",
+  "title": "new",
+  "design_type": "interior",
+  "source_type": "ai",
+  "generation_mode": "regenerate",
+  "cost_pkr": 200000.0,
+  "creation_date": "2026-07-07T14:11:24",
+  "last_modified": "2026-07-07T14:11:24",
+  "status": "ready",
+  "thumbnail_path": "variants/variant_2.png",
+  "base_360_path": "base_360.png",
+  "active_variant_id": "variant_2",
+  "variant_ids": [
+    "variant_1",
+    "variant_2"
+  ],
+  "composite_360_path": "variants/variant_2.png",
+  "variants": {
+    "variant_1": {
+      "variant_id": "variant_1",
+      "image_path": "variants/variant_1.png",
+      "prompt": "\"A cozy, modern minimalist bedroom interior designed for a compact space, soft neutral color palette with warm beige and light wood tones, a custom floor-to-ceiling wooden slat feature wall behind the bed, integrated warm LED strip lighting, a sleek space-saving wardrobe with matte finish, high-quality local fabric curtains, soft ambient lighting, photorealistic, 8k resolution, interior design magazine style, clean lines, clutter-free.\" Target budget: PKR 200,000. This is a higher-budget project. Keep the design aligned to the stated budget and avoid exaggerated luxury cues that exceed the cost. Prioritize room scale, furniture practicality, and durable finishes. Design type: interior. Create a realistic seamless equirectangular 360 panorama in 2:1 aspect ratio, full room/environment coverage, natural perspective, no text, no labels, no watermark, and no black seam or center split.\nVariant 1: create a clearly different but realistic option with unique materials, lighting, and layout mood. Keep it as a seamless panoramic image.",
+      "image_provider": "huggingface",
+      "created_at": "2026-07-07T14:11:24",
+      "width": 2048,
+      "height": 1024
+    },
+    "variant_2": {
+      "variant_id": "variant_2",
+      "image_path": "variants/variant_2.png",
+      "prompt": "\"A cozy, modern minimalist bedroom interior designed for a compact space, soft neutral color palette with warm beige and light wood tones, a custom floor-to-ceiling wooden slat feature wall behind the bed, integrated warm LED strip lighting, a sleek space-saving wardrobe with matte finish, high-quality local fabric curtains, soft ambient lighting, photorealistic, 8k resolution, interior design magazine style, clean lines, clutter-free.\" Target budget: PKR 200,000. This is a higher-budget project. Keep the design aligned to the stated budget and avoid exaggerated luxury cues that exceed the cost. Prioritize room scale, furniture practicality, and durable finishes. Design type: interior. Create a realistic seamless equirectangular 360 panorama in 2:1 aspect ratio, full room/environment coverage, natural perspective, no text, no labels, no watermark, and no black seam or center split.\nVariant 2: create a clearly different but realistic option with unique materials, lighting, and layout mood. Keep it as a seamless panoramic image.",
+      "image_provider": "huggingface",
+      "created_at": "2026-07-07T14:11:24",
+      "width": 2048,
+      "height": 1024
+    }
+  },
+  "frames": {},
+  "versions": {},
+  "panorama_layers": {
+    "structure_base": {
+      "layer_id": "structure_base",
+      "layer_type": "structure",
+      "name": "Base structure",
+      "source_type": "base",
+      "asset_path": "base_360.png",
+      "mask_path": "",
+      "created_at": "2026-07-07T14:11:24",
+      "z_order": 0,
+      "visible": true,
+      "locked": true,
+      "prompt": null,
+      "asset_reference": null,
+      "frame_id": null,
+      "source_view": null,
+      "panorama_bbox": null,
+      "legacy": false
+    }
+  }
+}

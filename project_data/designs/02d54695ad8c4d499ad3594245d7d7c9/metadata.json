@@ -1,0 +1,82 @@
+{
+  "schema_version": 4,
+  "project_id": "02d54695ad8c4d499ad3594245d7d7c9",
+  "title": "Interior Project",
+  "design_type": "interior",
+  "source_type": "user",
+  "generation_mode": "redesign",
+  "cost_pkr": 5000.0,
+  "creation_date": "2026-07-07T14:27:11",
+  "last_modified": "2026-07-07T14:27:11",
+  "status": "ready",
+  "thumbnail_path": "variants/variant_1.png",
+  "base_360_path": "base_360.png",
+  "active_variant_id": "variant_1",
+  "variant_ids": [
+    "variant_1",
+    "variant_2",
+    "variant_3",
+    "variant_4"
+  ],
+  "composite_360_path": "variants/variant_1.png",
+  "variants": {
+    "variant_1": {
+      "variant_id": "variant_1",
+      "image_path": "variants/variant_1.png",
+      "prompt": "",
+      "image_provider": "fixed-redesign-dataset",
+      "created_at": "2026-07-07T14:27:11",
+      "width": 1440,
+      "height": 720
+    },
+    "variant_2": {
+      "variant_id": "variant_2",
+      "image_path": "variants/variant_2.png",
+      "prompt": "",
+      "image_provider": "fixed-redesign-dataset",
+      "created_at": "2026-07-07T14:27:11",
+      "width": 1440,
+      "height": 720
+    },
+    "variant_3": {
+      "variant_id": "variant_3",
+      "image_path": "variants/variant_3.png",
+      "prompt": "",
+      "image_provider": "fixed-redesign-dataset",
+      "created_at": "2026-07-07T14:27:11",
+      "width": 1440,
+      "height": 720
+    },
+    "variant_4": {
+      "variant_id": "variant_4",
+      "image_path": "variants/variant_4.png",
+      "prompt": "",
+      "image_provider": "fixed-redesign-dataset",
+      "created_at": "2026-07-07T14:27:11",
+      "width": 1440,
+      "height": 720
+    }
+  },
+  "frames": {},
+  "versions": {},
+  "panorama_layers": {
+    "structure_base": {
+      "layer_id": "structure_base",
+      "layer_type": "structure",
+      "name": "Base structure",
+      "source_type": "base",
+      "asset_path": "base_360.png",
+      "mask_path": "",
+      "created_at": "2026-07-07T14:27:11",
+      "z_order": 0,
+      "visible": true,
+      "locked": true,
+      "prompt": null,
+      "asset_reference": null,
+      "frame_id": null,
+      "source_view": null,
+      "panorama_bbox": null,
+      "legacy": false
+    }
+  }
+}
